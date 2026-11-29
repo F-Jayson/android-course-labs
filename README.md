@@ -4,9 +4,9 @@
 
 | 实验 | 说明 | 语言 | 最近提交 |
 | --- | --- | --- | --- |
+| [exp_01](https://github.com/F-Jayson/exp_01) | The first repository for app development | Kotlin | 2026-09-14 |
 | [exp_02](https://github.com/F-Jayson/exp_02) | — | Kotlin | 2026-09-28 |
 | [exp_03](https://github.com/F-Jayson/exp_03) | exp_03 | Java | 2026-10-25 |
-| [HelloKotlin](https://github.com/F-Jayson/HelloKotlin) | The first repository for app development | Kotlin | 2026-09-14 |
 | [NotePad](https://github.com/F-Jayson/NotePad) | Mobile software development mid-term project | Java | 2026-11-22 |
 
 ---
